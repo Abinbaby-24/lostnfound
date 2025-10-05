@@ -1,0 +1,87 @@
+/* Custom Styles for Lost and Found System */
+body {
+    background-color: #08fe97;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 10px;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.badge {
+    font-size: 0.75em;
+    padding: 0.5em 0.75em;
+}
+
+/* Custom colors for status */
+.status-lost {
+    background-color: #dc3545;
+    color: white;
+}
+
+.status-found {
+    background-color: #198754;
+    color: white;
+}
+
+.status-claimed {
+    background-color: #0dcaf0;
+    color: black;
+}
+
+/* Hover effects */
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .btn-lg {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+}
+
+/* Animation for new items */
+@keyframes highlight {
+    0% { background-color: #e3e30f; }
+    100% { background-color: transparent; }
+}
+
+.highlight-new {
+    animation: highlight 2s ease-in-out;
+}
+
+/* Search box styling */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
